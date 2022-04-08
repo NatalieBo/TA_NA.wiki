@@ -68,85 +68,85 @@
 
 **Technical Leadership**
 
-Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
-Montreal CTO and Lead Developer: https://www.meetup.com/Montreal-CTO-Meetup/
-Vancouver Software Development Managers: https://www.meetup.com/Vancouver-Software-Development-Managers/
+* Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
+* Montreal CTO and Lead Developer: https://www.meetup.com/Montreal-CTO-Meetup/
+* Vancouver Software Development Managers: https://www.meetup.com/Vancouver-Software-Development-Managers/
 
 **Native Mobile**
 
-GDG Toronto Android: https://www.meetup.com/ToAndroidDev/
-NSCoder Toronto - MacOS and iOS Developer: https://www.meetup.com/NSCoderTO/
-Kotlin Toronto: https://www.meetup.com/Kotlin-Toronto/
-iOSKW: https://www.meetup.com/iOSKitchenerWaterloo/
-Ottawa-Gatineau CocoaHeads: https://www.meetup.com/Ottawa-Gatineau-CocoaHeads/
-Swift Hack Night: https://www.meetup.com/Swift-Hack-Night/
-Calgary IOS Developers: https://www.meetup.com/Calgary-iOS-Developers/
-Vancouver Android Developers: https://www.meetup.com/van-android-developers/
-Cocoaheads Montreal: https://www.meetup.com/CocoaHeads-Montreal/
-[SLACK] Android United: https://slofile.com/slack/android-united
-[SLACK] AndroidChat: https://androidchat.co/
-[SLACK] Cocoadevs: https://slofile.com/slack/cocoa-devs
-[SLACK] iOS Developers HQ: https://ios-developers.io/
+* GDG Toronto Android: https://www.meetup.com/ToAndroidDev/
+* NSCoder Toronto - MacOS and iOS Developer: https://www.meetup.com/NSCoderTO/
+* Kotlin Toronto: https://www.meetup.com/Kotlin-Toronto/
+* iOSKW: https://www.meetup.com/iOSKitchenerWaterloo/
+* Ottawa-Gatineau CocoaHeads: https://www.meetup.com/Ottawa-Gatineau-CocoaHeads/
+* Swift Hack Night: https://www.meetup.com/Swift-Hack-Night/
+* Calgary IOS Developers: https://www.meetup.com/Calgary-iOS-Developers/
+* Vancouver Android Developers: https://www.meetup.com/van-android-developers/
+* Cocoaheads Montreal: https://www.meetup.com/CocoaHeads-Montreal/
+* [SLACK] Android United: https://slofile.com/slack/android-united
+* [SLACK] AndroidChat: https://androidchat.co/
+* [SLACK] Cocoadevs: https://slofile.com/slack/cocoa-devs
+* [SLACK] iOS Developers HQ: https://ios-developers.io/
 
 **Design**
 
-Calgary UX: https://www.meetup.com/CalgaryUX/
-[SLACK] Designer Hangout: https://www.designerhangout.co/
-[SLACK] DesignUAE: https://www.designuae.org/
-[SLACK] United Designers: https://slofile.com/slack/uniteddesigners
-https://adplist.org/
+* Calgary UX: https://www.meetup.com/CalgaryUX/
+* [SLACK] Designer Hangout: https://www.designerhangout.co/
+* [SLACK] DesignUAE: https://www.designuae.org/
+* [SLACK] United Designers: https://slofile.com/slack/uniteddesigners
+* https://adplist.org/
 
 **Product Management**
 
-Toronto Women In Product Management: https://www.meetup.com/Toronto-Women-in-Product-Management/
-ProductTank Toronto: https://www.meetup.com/ProductTank_Toronto/
-Halifax Product Management: https://www.meetup.com/Halifax-Product-Management-Meetup-Group/
-ProductTank Ottawa: https://www.meetup.com/ProductTank-Ottawa/
-Product Calgary: https://www.meetup.com/ProductCalgary/
-Women of Product: https://www.meetup.com/WomenOfProductMTL/
-[SLACK] Product School: https://slofile.com/slack/product-school
-[SLACK] Mind the Product: http://slack.mindtheproduct.com/
-[SLACK] Product Manager HQ: https://productmanagerhq.com/join-the-community/
-[SLACK] Product led Growth: https://productled.com/community/
-[SLACK] Product-led Alliance: https://slofile.com/slack/productled
+* Toronto Women In Product Management: https://www.meetup.com/Toronto-Women-in-Product-Management/
+* ProductTank Toronto: https://www.meetup.com/ProductTank_Toronto/
+* Halifax Product Management: https://www.meetup.com/Halifax-Product-Management-Meetup-Group/
+* ProductTank Ottawa: https://www.meetup.com/ProductTank-Ottawa/
+* Product Calgary: https://www.meetup.com/ProductCalgary/
+* Women of Product: https://www.meetup.com/WomenOfProductMTL/
+* [SLACK] Product School: https://slofile.com/slack/product-school
+* [SLACK] Mind the Product: http://slack.mindtheproduct.com/
+* [SLACK] Product Manager HQ: https://productmanagerhq.com/join-the-community/
+* [SLACK] Product led Growth: https://productled.com/community/
+* [SLACK] Product-led Alliance: https://slofile.com/slack/productled
 
 **Information Security/Application Security**
 
-Cyber Tech & Risk: https://www.meetup.com/Cyber-Tech-Risk/
-OWASP Toronto Chapter: https://www.meetup.com/OWASP-Toronto/
+* Cyber Tech & Risk: https://www.meetup.com/Cyber-Tech-Risk/
+* OWASP Toronto Chapter: https://www.meetup.com/OWASP-Toronto/
 
 **DevOps/Site Reliability Engineering**
 
-DevOpsTO: https://www.meetup.com/DevOpsTO/
-North Toronto Cloud & DevOps User Group: https://www.meetup.com/NorthTorontoUG/
-Toronto Enterprise DevOps User Group: https://www.meetup.com/Toronto-Enterprise-DevOps-User-Group/
-DevOps Halifax: https://www.meetup.com/DevOps-Halifax/
-Ottawa DevOps Group: https://www.meetup.com/DevOps-Ottawa/
-Docker Montreal: https://www.meetup.com/Docker-Montreal/
-Calgary Cloud Native & Kubernetes Meetup: https://www.meetup.com/Alberta-Cloud-Native-Meetup/
-Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
-Linux Foundation Cloud Certifications: https://www.credly.com/organizations/the-linux-foundation/badges
-[SLACK] Cloud Study Network: https://slofile.com/slack/cloudstudynet
-[SLACK] Site Reliability Engineering: https://slofile.com/slack/sre-community
-[SLACK] DevOpsLinks: https://slofile.com/slack/devopslinks
-[SLACK] Serverless: https://slofile.com/slack/serverlesschat
-[SLACK] Firebase community on slack: https://firebase-community.appspot.com/
-[SLACK] DevOpsCommunity: https://devopschat.co/register
-[SLACK] Kubernetes: http://slack.k8s.io/
+* DevOpsTO: https://www.meetup.com/DevOpsTO/
+* North Toronto Cloud & DevOps User Group: https://www.meetup.com/NorthTorontoUG/
+* Toronto Enterprise DevOps User Group: https://www.meetup.com/Toronto-Enterprise-DevOps-User-Group/
+* DevOps Halifax: https://www.meetup.com/DevOps-Halifax/
+* Ottawa DevOps Group: https://www.meetup.com/DevOps-Ottawa/
+* Docker Montreal: https://www.meetup.com/Docker-Montreal/
+* Calgary Cloud Native & Kubernetes Meetup: https://www.meetup.com/Alberta-Cloud-Native-Meetup/
+* Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
+* Linux Foundation Cloud Certifications: https://www.credly.com/organizations/the-linux-foundation/badges
+* [SLACK] Cloud Study Network: https://slofile.com/slack/cloudstudynet
+* [SLACK] Site Reliability Engineering: https://slofile.com/slack/sre-community
+* [SLACK] DevOpsLinks: https://slofile.com/slack/devopslinks
+* [SLACK] Serverless: https://slofile.com/slack/serverlesschat
+* [SLACK] Firebase community on slack: https://firebase-community.appspot.com/
+* [SLACK] DevOpsCommunity: https://devopschat.co/register
+* [SLACK] Kubernetes: http://slack.k8s.io/
 
 **Testing**
 
-Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
-Software Test Automation: https://www.meetup.com/Software-Test-Automation/
+* Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
+* Software Test Automation: https://www.meetup.com/Software-Test-Automation/
 
 **Data**
 
-Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
-Women in AI & Machine Learning: https://www.meetup.com/WinAIML/
-[SLACK] Datatalks: https://datatalks.club/slack.html
-[SLACK] AI Researchers: https://slofile.com/slack/ai-researchers
-[SLACK] Data Science Community: https://community.dataquest.io/
-[SLACK] Power BI User: https://slofile.com/slack/powerbiusers
+* Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
+* Women in AI & Machine Learning: https://www.meetup.com/WinAIML/
+* [SLACK] Datatalks: https://datatalks.club/slack.html
+* [SLACK] AI Researchers: https://slofile.com/slack/ai-researchers
+* [SLACK] Data Science Community: https://community.dataquest.io/
+* [SLACK] Power BI User: https://slofile.com/slack/powerbiusers
 
 **Some diversity and inclusion organizations to be involved with: **
 
