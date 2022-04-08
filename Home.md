@@ -148,9 +148,10 @@
 * [SLACK] Data Science Community: https://community.dataquest.io/
 * [SLACK] Power BI User: https://slofile.com/slack/powerbiusers
 
-**Some diversity and inclusion organizations to be involved with: **
+**Some diversity and inclusion organizations to be involved with:**
 
 **BIPOC Communities in Tech**
+
 * DevColor (Black Professionals in Tech - US): https://devcolor.org/
 * Technologists of Color (Black Professionals in Tech - US):https://www.linkedin.com/company/techsofcolor/
 * BIT - Blacks in Technology (Black Professionals in Tech - US): https://www.blacksintechnology.net/
@@ -173,18 +174,22 @@
 * Women in Tech (Global): https://women-in-tech.org/
 * ADA's List (EMEA): https://www.adaslist.co/about
 * PowerToFly (NA): https://powertofly.com/
+
 **LGBTQ2+ Communities in Tech **
 * VentureOut (LGBTQ2A+ in Tech - CAN): https://www.ventureout.ca/
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN): https://bridgeschool.io/
 * Lesbians in Tech (LGBTQ2A+ in Tech - US): https://lesbianswhotech.org/about/
 * Out in Tech (LGBTQ2A+ in Tech - US): https://outintech.com/
+
 **Communities with different abilities in Tech**
 * LimeConnect (Students with different abilities - CAN/US): https://www.limeconnect.com/
+
 **Indigenous Communities in Tech**
 * Technology Council (Indigenous communities in Tech - CAN): https://technologycouncil.ca/
 * American Indian Science and Engineering Society (Indigenous communities in Tech - US): https://www.aises.org/
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN): https://ciit.io/
 * PLATO - Indigenous Software Testers: https://www.linkedin.com/in/scott-dillon-b-mgmt-19a69056/?originalSubdomain=ca
+
 **Military Communities in Tech**
 * Operation Code (Military Veterans in Tech - US): https://operationcode.org/
 * Veterans Who Code (Military Veterans in Tech - CAN): https://vetswhocode.io/
