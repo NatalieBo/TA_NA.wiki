@@ -175,7 +175,7 @@
 * ADA's List (EMEA): https://www.adaslist.co/about
 * PowerToFly (NA): https://powertofly.com/
 
-**LGBTQ2+ Communities in Tech **
+**LGBTQ2+ Communities in Tech**
 * VentureOut (LGBTQ2A+ in Tech - CAN): https://www.ventureout.ca/
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN): https://bridgeschool.io/
 * Lesbians in Tech (LGBTQ2A+ in Tech - US): https://lesbianswhotech.org/about/
